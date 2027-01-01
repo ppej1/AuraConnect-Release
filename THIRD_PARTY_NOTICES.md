@@ -7,6 +7,7 @@ AI models, shaders, textures, and metadata APIs.
 
 ## 1. MIT License Components
 - **Virtual Display Driver (MttVDD)** — Copyright (c) MikeTheTech / VirtualDisplay Contributors (MIT License).
+- **ViGEmBus Virtual Gamepad Emulation Framework (v1.22.0)** — Copyright (c) Benjamin Höglinger-Stelzer / Nefarius Software Solutions e.U. (MIT License, https://github.com/nefarius/ViGEmBus).
 - **AMD FidelityFX Super Resolution 1.0 (EASU / RCAS)** — Copyright (c) 2021 Advanced Micro Devices, Inc. (MIT License).
 - **Anime4K** — Copyright (c) 2019–2024 bloc97 (MIT License).
 - **Microsoft ONNX Runtime DirectML** — Copyright (c) Microsoft Corporation (MIT License).

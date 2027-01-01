@@ -1,4 +1,4 @@
-﻿# AuraConnect v1.0.0 — AuraDex 궁극의 진화: 나만의 꿈의 놀이터, 일과 놀이를 한곳에서
+# AuraConnect v1.0.0 — AuraDex 궁극의 진화: 나만의 꿈의 놀이터, 일과 놀이를 한곳에서
 
 > **The Ultimate Evolution of AuraDex — Your Personal Dream Playground, Work and Play in One Space**
 
@@ -22,8 +22,8 @@ flowchart LR
 | 산출물 | 대상 | 용량 | SHA-256 | 다운로드 |
 |---|---|---:|---|---|
 | **AuraConnect-v1.0.0.apk** | Android XR / XREAL AURA | 283.1 MB | `16466808E620924F84D6CE95C6B8896B65B00F96D1F0A818E6CF840C1AD38D87` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnect-v1.0.0.apk) |
-| **AuraConnectHost-v1.0.0-Setup.exe** | Windows 10/11 (x64) 표준 설치 (권장) | 147.0 MB | `4C6AABC58E931E264046BAA51B06AB83814E1A888E220F64543A46DE8B73362E` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-Setup.exe) |
-| **AuraConnectHost-v1.0.0-win64.zip** | Windows 10/11 (x64) 포터블 | 146.8 MB | `6BC1E8D02F1B27459FCAB03E1300AB1BA1CD23D3EBEF593C049CAC7F155F8775` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-win64.zip) |
+| **AuraConnectHost-v1.0.0-Setup.exe** | Windows 10/11 (x64) 표준 설치 (권장) | 150.9 MB | `B978868B4FA6CD0C0601870293171240A4312DC068B92FA069D38A2FCA8A2DE8` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-Setup.exe) |
+| **AuraConnectHost-v1.0.0-win64.zip** | Windows 10/11 (x64) 포터블 | 150.6 MB | `D4CA76F3E63617DDD315A43900779BCA0C7E419BB38AA33552627DEFA0D9F1E3` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-win64.zip) |
 
 - 릴리즈 페이지: https://github.com/ppej1/AuraConnect-Release/releases/tag/v1.0.0
 - Android XR 파일 관리자 동반 앱 (**AuraFiles v0.9.0**): https://github.com/ppej1/AuraFiles-Release/releases/tag/v0.9.0
@@ -81,12 +81,12 @@ flowchart LR
 2. `Shizuku` 앱 설치 후 `개발자 옵션 → 무선 디버깅`으로 Shizuku 페어링 및 **시작(Start)** 실행.
 3. `AuraConnect` 첫 실행 시 Shizuku 권한 및 `모든 파일 접근 권한` 허용.
 
-### 2. Windows PC 호스트 설치 2가지 & 가상 비디오 드라이버 (`MttVDD`)
-- **방식 1 (`AuraConnectHost-v1.0.0-Setup.exe`, 권장):** 드라이버(`MttVDD`) · AI 런타임(DirectML/ONNX) · 3D 깊이 모델 · LGPLv3 `ffmpeg.exe`가 모두 내장되어 있어 실행 시 UAC 1회 승인으로 프로그램 + `MttVDD` 가상 디스플레이 드라이버 + 무-UAC 전원 예약 작업 + Windows 방화벽 규칙까지 한 번에 자동 설치됩니다. (Windows `설치된 앱`에서 제거 시 드라이버와 예약 작업까지 자동 삭제)
-- **방식 2 (`AuraConnectHost-v1.0.0-win64.zip`, 포터블):** 압축 해제 후 `AuraConnectHost.exe` 실행. 폴더 내 `drivers\mttvdd\`에 드라이버가 포함되어 있어 안경에서 가상모니터를 처음 켤 때 UAC 1회로 자동 설치됩니다(`Install-Driver-And-Firewall.bat` / `Uninstall-Driver.bat` 수동 스크립트 동봉).
+### 2. Windows PC 호스트 설치 2가지 & 가상 디스플레이(`MttVDD`) · 게임패드(`ViGEmBus`) 드라이버
+- **방식 1 (`AuraConnectHost-v1.0.0-Setup.exe`, 권장):** 가상 모니터 드라이버(`MttVDD`) · 무선 패드용 가상 게임패드 드라이버(`ViGEmBus v1.22.0`) · AI 런타임(DirectML/ONNX) · 3D 깊이 모델 · LGPLv3 `ffmpeg.exe`가 모두 내장되어 있어 실행 시 UAC 1회 승인으로 프로그램 + `MttVDD` + `ViGEmBus v1.22.0`(미설치 시 자동 무음 설치) + 무-UAC 전원 예약 작업 + Windows 방화벽 규칙까지 한 번에 자동 설치됩니다. *(Both virtual display driver MttVDD and wireless gamepad driver ViGEmBus v1.22.0 are bundled and installed automatically.)*
+- **방식 2 (`AuraConnectHost-v1.0.0-win64.zip`, 포터블):** 압축 해제 후 `AuraConnectHost.exe` 실행. 폴더 내 `drivers\mttvdd\` 및 `drivers\vigembus\`에 두 드라이버가 모두 포함되어 있어 안경에서 가상모니터 또는 무선 게임패드를 처음 사용할 때 UAC 1회로 자동 설치됩니다(`Install-Driver-And-Firewall.bat` / `Uninstall-Driver.bat` 수동 스크립트 동봉).
 - **운영 참고 사항:**
   - 관리자 권한으로 실행되는 게임(몬스터 헌터 등)을 가상모니터로 자동 이동·조작하려면 Windows UIPI 보안 정책상 `AuraConnectHost.exe`도 관리자 권한 실행이 필요합니다.
-  - 무선 게임패드 에뮬레이션 사용 시 `ViGEmBus` 드라이버를 PC에 설치해 주세요.
+  - 가상 모니터 드라이버(`MttVDD`) 및 무선 패드용 가상 게임패드 드라이버(`ViGEmBus v1.22.0`) 모두 `Setup.exe` / `.zip` 패키지에 내장되어 자동 설치되므로 별도 다운로드가 필요 없습니다. *(Both MttVDD and ViGEmBus v1.22.0 are bundled — no separate driver download required.)*
 
 ---
 
