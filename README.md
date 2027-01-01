@@ -11,7 +11,7 @@
 flowchart LR
     A["XREAL AURA (Android XR)\nRemote Workspace · Aura Playground · DeX"]
     B["Windows PC Host (AuraConnectHost.exe)\nWGC D3D11 · MFT Zero-Copy HEVC · DirectML 3D · MttVDD"]
-    A <-->|"mTLS TCP 19400 · UDP 19401 · AES-GCM Video TCP 19403"| B
+    A <-->|"TCP 19400/19403 · UDP 19401/19402/19404 (mTLS/AES-GCM)"| B
     A <-->|"USB-C DisplayPort Alt-Mode (0ms DirectGlasses SwapChain)"| B
 ```
 
