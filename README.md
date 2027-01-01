@@ -21,7 +21,7 @@ flowchart LR
 
 | 산출물 | 대상 | 용량 | SHA-256 | 다운로드 |
 |---|---|---:|---|---|
-| **AuraConnect-v1.0.0.apk** | Android XR / XREAL AURA | 283.1 MB | `16466808E620924F84D6CE95C6B8896B65B00F96D1F0A818E6CF840C1AD38D87` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnect-v1.0.0.apk) |
+| **AuraConnect-v1.0.0.apk** | Android XR / XREAL AURA | 283.2 MB | `503A587296E8056AD0FC9FEAFF061F72D04BE3F02DD98BE7B45CF2F52DA948E2` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnect-v1.0.0.apk) |
 | **AuraConnectHost-v1.0.0-Setup.exe** | Windows 10/11 (x64) 표준 설치 (권장) | 150.9 MB | `B978868B4FA6CD0C0601870293171240A4312DC068B92FA069D38A2FCA8A2DE8` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-Setup.exe) |
 | **AuraConnectHost-v1.0.0-win64.zip** | Windows 10/11 (x64) 포터블 | 150.6 MB | `D4CA76F3E63617DDD315A43900779BCA0C7E419BB38AA33552627DEFA0D9F1E3` | [직접 다운로드](https://github.com/ppej1/AuraConnect-Release/releases/download/v1.0.0/AuraConnectHost-v1.0.0-win64.zip) |
 
