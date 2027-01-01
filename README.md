@@ -85,7 +85,7 @@ flowchart LR
 - **방식 1 (`AuraConnectHost-v1.0.0-Setup.exe`, 권장):** 드라이버(`MttVDD`) · AI 런타임(DirectML/ONNX) · 3D 깊이 모델 · LGPLv3 `ffmpeg.exe`가 모두 내장되어 있어 실행 시 UAC 1회 승인으로 프로그램 + `MttVDD` 가상 디스플레이 드라이버 + 무-UAC 전원 예약 작업 + Windows 방화벽 규칙까지 한 번에 자동 설치됩니다. (Windows `설치된 앱`에서 제거 시 드라이버와 예약 작업까지 자동 삭제)
 - **방식 2 (`AuraConnectHost-v1.0.0-win64.zip`, 포터블):** 압축 해제 후 `AuraConnectHost.exe` 실행. 폴더 내 `drivers\mttvdd\`에 드라이버가 포함되어 있어 안경에서 가상모니터를 처음 켤 때 UAC 1회로 자동 설치됩니다(`Install-Driver-And-Firewall.bat` / `Uninstall-Driver.bat` 수동 스크립트 동봉).
 - **운영 참고 사항:**
-  - 관리자 권한으로 실행되는 게임(원신, 몬스터 헌터 등)을 가상모니터로 자동 이동·조작하려면 Windows UIPI 보안 정책상 `AuraConnectHost.exe`도 관리자 권한 실행이 필요합니다.
+  - 관리자 권한으로 실행되는 게임(몬스터 헌터 등)을 가상모니터로 자동 이동·조작하려면 Windows UIPI 보안 정책상 `AuraConnectHost.exe`도 관리자 권한 실행이 필요합니다.
   - 무선 게임패드 에뮬레이션 사용 시 `ViGEmBus` 드라이버를 PC에 설치해 주세요.
 
 ---
